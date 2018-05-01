@@ -1,6 +1,6 @@
 # Housekeeping messages
 
-- ADC * 6: `ADCN[int][float][padding]`
+- ADC * 6: `ADCN[uint32][float][padding]`
 - voltage: `VOLT[float][padding][padding]`
 - temperature: `TEMP[float][padding][padding]`
 - acceleration(x,y,z): `ACCL[float][float][float]`
