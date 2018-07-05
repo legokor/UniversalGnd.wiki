@@ -116,9 +116,9 @@ _Source: [Wikipedia](https://en.wikipedia.org/wiki/NMEA_0183#Message_structure)_
 
 Message | Description
 -------------|-------------
-GRHKR | House-keeping packet request
-GRSFQ | Set radio frequency
-GRACK | ACK message sent by the modem
+**[GRHKR](https://github.com/legokor/UniversalGnd/wiki/UPRA-GND.RF69x-Modem---PC--ICD#grhkr---house-keeping-request)** | House-keeping packet request
+**[GRSFQ](https://github.com/legokor/UniversalGnd/wiki/UPRA-GND.RF69x-Modem---PC--ICD#grsfq---set-frequency-request)** | Set radio frequency
+**[GRACK](https://github.com/legokor/UniversalGnd/wiki/UPRA-GND.RF69x-Modem---PC--ICD#grack---ack-message)** | ACK message sent by the modem
 
 ### GRHKR - House-keeping request
 
