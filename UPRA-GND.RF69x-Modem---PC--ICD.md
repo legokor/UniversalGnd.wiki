@@ -40,8 +40,8 @@ $$ | START bytes
 CCCCCC | callsign
 iii | Message ID*
 hhmmss | GPS time (UTC) (hh-hours, mm-minutes, ss-seconds)
-(+/-)xxxx.xxxx | latitude (NMEA format)
-(+/-)xxxxx.xxxx | longitude (NMEA format)
+(+/-)xxxx.xxx | latitude (NMEA format)
+(+/-)xxxxx.xxx | longitude (NMEA format)
 aaaaa | altitude (m)
 eeee | external temperature (*10 °C -> eee.e°C)
 ooo | OBC module temperature (*10 °C -> ooo°C)
