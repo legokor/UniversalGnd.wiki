@@ -1,4 +1,3 @@
-# MaM 2019 Message Protocol
 Message protocol specification for the 2019 MaM rover. For rover control specifications and control panel layout see <***insert link here***>.
 
 ## Packets sent by GND to rover
