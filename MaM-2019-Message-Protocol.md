@@ -6,6 +6,7 @@ Packets sent to rover are specified in a way that allows the rover on-board soft
 
 Packet | Description
 --- | ---
+**SRC`<source>`** | Set control source to `<source>`: **0** is LoRa, **1** is WiFi, **3** is serial
 **MFH`<angle>`** | **M**ove **F**orward **H**igh-speed, turn angle `<angle>`
 **MFL`<angle>`** | **M**ove **F**orward **L**ow-speed, turn angle `<angle>`
 **MBH`<angle>`** | **M**ove **B**ackward **H**igh-speed, turn angle `<angle>`
