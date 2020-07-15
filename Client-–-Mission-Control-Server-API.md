@@ -18,7 +18,7 @@ Field | Contents
 Flight prediction for a high-altitude balloon flight.
 Field | Contents
 ------|-----
-`locations` | Array of `location.hab` messages
+`locations` | Array of `coords.geo` messages
 
 ---
 
